@@ -1,0 +1,29 @@
+﻿{   
+  "EmailSettings": {
+    "SenderEmail": "intunereports@techuisitive.com"
+  },
+
+  "Reports": [
+    {
+      "Enabled": true,
+      "ReportName": "Device Inventory Report",
+      "ReportType": "ManagedDevices",
+      "FileName": "DeviceInventory",
+      "ReportUri": "https://graph.microsoft.com/beta/deviceManagement/managedDevices",
+      "Recipients": [
+        "equebal.ahmad@techuisitive.com"
+      ]
+    },
+
+    {
+       "Enabled": true,
+       "ReportName": "Device Compliance Report",
+       "ReportType": "Compliance",
+       "FileName": "DeviceCompliance",
+       "ReportUri": "https://graph.microsoft.com/beta/deviceManagement/managedDevices",
+      "Recipients": [
+        "equebal.ahmad@techuisitive.com"
+      ]
+    }
+  ]
+}
